@@ -1,6 +1,6 @@
 ![Ashish Dohare — Machine Learning and Backend Development](./ashish-banner.png)
 
-I’m Aashu, a computer science student at **KL University**. I’m looking for an internship in machine learning or backend development.
+I’m Ashish, a computer science student at **KL University**. I’m looking for an internship in machine learning or backend development.
 
 **AWS Certified Cloud Practitioner** · June 2026 · [Connect on LinkedIn](https://www.linkedin.com/in/ashish-dohare-905758367/)
 
